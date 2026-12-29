@@ -1,2 +1,2 @@
-# Antes-o-Despu-s-
+# Antes-o-Despues-
 Antes or Después? Juego de Historia
