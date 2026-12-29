@@ -1,2 +1,3 @@
 # Antes-o-Despues-
-Antes or Después? Juego de Historia
+Antes o Después? Juego de Historia
+Señala que evento histórico ocurrió antes o después del otro.
