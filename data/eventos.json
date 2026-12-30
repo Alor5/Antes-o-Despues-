@@ -249,7 +249,7 @@
   { "id": "portugal_austria", "titulo": "Portugal bajo la casa de Austria", "anio": 1580, "precision": "exacto", "imagen": "Imagenes2/Portugal bajo la casa de Austria.jpg" },
   { "id": "cueva_denisova", "titulo": "Primeras ocupaciones de la cueva de Denísova", "anio": -300000, "precision": "aproximado", "imagen": "Imagenes2/Primeras ocupaciones de la cueva de Denísova.jpg" },
   { "id": "batalla_kalka", "titulo": "Batalla del río Kalka", "anio": 1223, "precision": "exacto", "imagen": "Imagenes2/Batalla del río Kalka.jpg" },
-  { "id": "ivan_iv_zar", "titulo": "Iván IV es coronado zar", "anio": 1547, "precision": "exacto", "imagen": "Imagenes2/Iván IV es coronado zar.jpg" },
+  { "id": "ivan_iv_zar", "titulo": "Iván IV es Coronado Zar", "anio": 1547, "precision": "exacto", "imagen": "Imagenes2/Iván IV es coronado zar.jpg" },
   { "id": "epoca_tumultos", "titulo": "Época de los Tumultos", "anio": 1605, "precision": "exacto", "imagen": "Imagenes2/Época de los Tumultos.jpg" },
   { "id": "imperio_ruso", "titulo": "Imperio ruso", "anio": 1721, "precision": "exacto", "imagen": "Imagenes2/Imperio ruso.jpg" },
   { "id": "batalla_borodino", "titulo": "Batalla de Borodinó", "anio": 1812, "precision": "exacto", "imagen": "Imagenes2/Batalla de Borodinó.jpg" },
